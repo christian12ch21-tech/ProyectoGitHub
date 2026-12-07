@@ -1,0 +1,17 @@
+{
+  "name": "stylehub-next",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port 3002",
+    "build": "next build",
+    "start": "next start --port 3002"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "next": "^16.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

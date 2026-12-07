@@ -1,0 +1,13 @@
+{
+  "name": "stylehub",
+  "private": true,
+  "scripts": {
+    "instalar": "npm install && cd api-express && npm install && cd ../stylehub-react && npm install && cd ../stylehub-vue && npm install && cd ../stylehub-next && npm install",
+    "api": "cd api-express && npm start",
+    "react": "cd stylehub-react && npm run dev",
+    "vue": "cd stylehub-vue && npm run dev",
+    "next": "cd stylehub-next && npm run dev",
+    "start": "concurrently -k -n API,REACT,VUE,NEXT -c yellow,cyan,green,magenta \"npm run api\" \"npm run react\" \"npm run vue\" \"npm run next\""
+  },
+  "devDependencies": { "concurrently": "^10.0.7" }
+}
